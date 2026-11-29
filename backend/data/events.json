@@ -4277,7 +4277,7 @@
   {
     "date": "2026/12/29",
     "day": "火",
-    "artist": "ZOOZ",
+    "artist": "nayuta",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -4286,7 +4286,7 @@
   {
     "date": "2026/12/29",
     "day": "火",
-    "artist": "nayuta",
+    "artist": "ZOOZ",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -4961,8 +4961,17 @@
   {
     "date": "2027/01/26",
     "day": "火",
+    "artist": "naonari ueda",
+    "title": "naonari ueda / DietGRRRL / NovaFlash / bluekeys",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/26",
+    "day": "火",
     "artist": "DietGRRRL",
-    "title": "DietGRRRL / NovaFlash / bluekeys",
+    "title": "naonari ueda / DietGRRRL / NovaFlash / bluekeys",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -4971,7 +4980,7 @@
     "date": "2027/01/26",
     "day": "火",
     "artist": "NovaFlash",
-    "title": "DietGRRRL / NovaFlash / bluekeys",
+    "title": "naonari ueda / DietGRRRL / NovaFlash / bluekeys",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -4980,25 +4989,7 @@
     "date": "2027/01/26",
     "day": "火",
     "artist": "bluekeys and more...",
-    "title": "DietGRRRL / NovaFlash / bluekeys",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/27",
-    "day": "水",
-    "artist": "新實幸太朗",
-    "title": "新實幸太朗 / こもも / タイラキタ / シーサー / マルヤマ from ニゲローズとフンダパップス",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/27",
-    "day": "水",
-    "artist": "こもも",
-    "title": "新實幸太朗 / こもも / タイラキタ / シーサー / マルヤマ from ニゲローズとフンダパップス",
+    "title": "naonari ueda / DietGRRRL / NovaFlash / bluekeys",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -5007,7 +4998,16 @@
     "date": "2027/01/27",
     "day": "水",
     "artist": "タイラキタ",
-    "title": "新實幸太朗 / こもも / タイラキタ / シーサー / マルヤマ from ニゲローズとフンダパップス",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/27",
+    "day": "水",
+    "artist": "こもも",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -5016,7 +5016,7 @@
     "date": "2027/01/27",
     "day": "水",
     "artist": "シーサー",
-    "title": "新實幸太朗 / こもも / タイラキタ / シーサー / マルヤマ from ニゲローズとフンダパップス",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -5025,34 +5025,16 @@
     "date": "2027/01/27",
     "day": "水",
     "artist": "マルヤマ",
-    "title": "新實幸太朗 / こもも / タイラキタ / シーサー / マルヤマ from ニゲローズとフンダパップス",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
   },
   {
-    "date": "2027/01/28",
-    "day": "木",
-    "artist": "絶妙なアンバランズ",
-    "title": "絶妙なアンバランズ / ANIKI BAND / 河童のヨーコ / ナタリーはぜかわ / ヒラコバーン",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/28",
-    "day": "木",
-    "artist": "ANIKI BAND",
-    "title": "絶妙なアンバランズ / ANIKI BAND / 河童のヨーコ / ナタリーはぜかわ / ヒラコバーン",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/28",
-    "day": "木",
-    "artist": "河童のヨーコ",
-    "title": "絶妙なアンバランズ / ANIKI BAND / 河童のヨーコ / ナタリーはぜかわ / ヒラコバーン",
+    "date": "2027/01/27",
+    "day": "水",
+    "artist": "新實幸太朗",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -5061,7 +5043,7 @@
     "date": "2027/01/28",
     "day": "木",
     "artist": "ナタリーはぜかわ",
-    "title": "絶妙なアンバランズ / ANIKI BAND / 河童のヨーコ / ナタリーはぜかわ / ヒラコバーン",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -5069,8 +5051,35 @@
   {
     "date": "2027/01/28",
     "day": "木",
-    "artist": "ヒラコバーン and more...",
-    "title": "絶妙なアンバランズ / ANIKI BAND / 河童のヨーコ / ナタリーはぜかわ / ヒラコバーン",
+    "artist": "ヒラコバーン",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/28",
+    "day": "木",
+    "artist": "ANIKI BAND",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/28",
+    "day": "木",
+    "artist": "河童のヨーコ",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/28",
+    "day": "木",
+    "artist": "絶妙なアンバランズ",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -16200,6 +16209,42 @@
     "note": ""
   },
   {
+    "date": "2027/01/29",
+    "day": "金",
+    "artist": "ZIYOLA",
+    "title": "ZIYOLA再始動主催　「E.D.E.N」",
+    "url": "https://clubdrop.jp/schedule/detail/55439",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/29",
+    "day": "金",
+    "artist": "LAST SCREAM DAYZ",
+    "title": "ZIYOLA再始動主催　「E.D.E.N」",
+    "url": "https://clubdrop.jp/schedule/detail/55439",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/29",
+    "day": "金",
+    "artist": "SUBLIMINALS",
+    "title": "ZIYOLA再始動主催　「E.D.E.N」",
+    "url": "https://clubdrop.jp/schedule/detail/55439",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/29",
+    "day": "金",
+    "artist": "羅刹",
+    "title": "ZIYOLA再始動主催　「E.D.E.N」",
+    "url": "https://clubdrop.jp/schedule/detail/55439",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
     "date": "2027/01/30",
     "day": "土",
     "artist": "なんキニ！",
@@ -19332,6 +19377,357 @@
     "note": ""
   },
   {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "+Alpha",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "#PANnana",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "#BEMYLOVE",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "キラピュアップ",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "リリシック学園",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Nody",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ALONYS",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "anemoreel",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Asters Seed練習生",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ParaMilia",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "9uasar",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ふぁんたす！",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "BUGTTE!",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "星もつもれば惑星となる!",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ハピネスクラッカー!",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ちょこみんと",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "イロハサクラ",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Le siana",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ミケネコガールズ",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "CozMICぱれーど",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "てんぽぷりも♪",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "プラチナリボン",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Fille mimi",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "むげんこんぜ",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "alpha⁂Lux",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "にぃよん!",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "超★NOVA'",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "なにわぱれっと",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Poifull",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Morpho",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "わんみゅーず!",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "パイナップルクラブ",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Melucharm",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "あおぞらをキミに",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "tune time capsule",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "LAST PiECE",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "天色のメロディー",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "CLANCROWN",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "スイモアマイモン！",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
     "date": "2026/12/25",
     "day": "金",
     "artist": "SPRISE",
@@ -19460,7 +19856,16 @@
   {
     "date": "2027/01/28",
     "day": "木",
-    "artist": "MANATY and more...",
+    "artist": "MANATY",
+    "title": "VARON×BASSONTOP OSAKI pre.俺の見たいバンド集めました vol.68 TAHNKS EVENT 6th ANNIVERSARY BASH!! DAY2",
+    "url": "https://osaka-varon.jp/schedule/detail/56249",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/28",
+    "day": "木",
+    "artist": "Disconnect Cendrillonand",
     "title": "VARON×BASSONTOP OSAKI pre.俺の見たいバンド集めました vol.68 TAHNKS EVENT 6th ANNIVERSARY BASH!! DAY2",
     "url": "https://osaka-varon.jp/schedule/detail/56249",
     "venue": "VARON",
@@ -21377,8 +21782,125 @@
   {
     "date": "2026/12/19",
     "day": "土",
-    "artist": "coming soon...",
-    "title": "HALL RENTAL",
+    "artist": "せのK shampoo〜ハルノパンクス〜",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "EGUCHIAMEN",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ゆきみち大好きやで愛してる",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ヒカルモットカッティングセイ",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "ドM",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "⊂二二二二⊃ブーン",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "きのこ嫌い",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "うんちパラダイス",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "超・ヤリマーン",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "和田冷え。",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Confidence HyuMan JP",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Hide Ga Arc",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "Age最高Factory",
+    "title": "京府医ジョイント",
+    "url": "https://osaka-zeela.jp/schedule/detail/49810",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "カマスシカナイ",
+    "title": "京府医ジョイント",
     "url": "https://osaka-zeela.jp/schedule/detail/49810",
     "venue": "Zeela",
     "note": ""
@@ -23591,15 +24113,6 @@
   {
     "date": "2026/11/30",
     "day": "月",
-    "artist": "Yukky",
-    "title": "LoversRock SP",
-    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
-    "venue": "knave",
-    "note": ""
-  },
-  {
-    "date": "2026/11/30",
-    "day": "月",
     "artist": "河村麻未",
     "title": "LoversRock SP",
     "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
@@ -23610,6 +24123,60 @@
     "date": "2026/11/30",
     "day": "月",
     "artist": "Kanon",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "※出演を予定しておりましたYukkyは、体調不良により出演キャンセルとなりました。",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "それに伴い開場・開演時間が変更となります。",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "18:00",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "18:30→18:30",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "19:00",
+    "title": "LoversRock SP",
+    "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2026/11/30",
+    "day": "月",
+    "artist": "前日のご報告となり大変申し訳ありませんがご理解のほどよろしくお願いいたします。",
     "title": "LoversRock SP",
     "url": "http://www.knave.co.jp/schedule/s_2026_11.html",
     "venue": "knave",
@@ -25681,6 +26248,51 @@
     "day": "日",
     "artist": "千日前プロレス",
     "title": "knave 25th anniversary",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
+    "artist": "キトンブルー",
+    "title": "耳鳴りを辿る",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
+    "artist": "ender:tic",
+    "title": "耳鳴りを辿る",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
+    "artist": "Mei",
+    "title": "耳鳴りを辿る",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
+    "artist": "MAYBE!BABY",
+    "title": "耳鳴りを辿る",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
+    "artist": "and more...!",
+    "title": "耳鳴りを辿る",
     "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
     "venue": "knave",
     "note": ""
