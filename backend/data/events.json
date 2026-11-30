@@ -1119,7 +1119,7 @@
     "date": "2026/12/07",
     "day": "月",
     "artist": "鴉",
-    "title": "ただいまを携えて",
+    "title": "ただいまを携え",
     "url": "https://fireloop.net/schedule_now.shtml#1207",
     "venue": "寺田町Fireloop",
     "note": ""
@@ -3188,17 +3188,8 @@
   {
     "date": "2026/12/03",
     "day": "木",
-    "artist": "mickey",
-    "title": "",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2026/12/03",
-    "day": "木",
     "artist": "那衣",
-    "title": "",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3207,7 +3198,7 @@
     "date": "2026/12/03",
     "day": "木",
     "artist": "池原匡一郎",
-    "title": "",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3216,7 +3207,7 @@
     "date": "2026/12/03",
     "day": "木",
     "artist": "テコ",
-    "title": "",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3225,7 +3216,7 @@
     "date": "2026/12/03",
     "day": "木",
     "artist": "意識",
-    "title": "",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3234,7 +3225,34 @@
     "date": "2026/12/03",
     "day": "木",
     "artist": "ツネ。",
-    "title": "",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2026/12/03",
+    "day": "木",
+    "artist": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2026/12/03",
+    "day": "木",
+    "artist": "それに伴いタイムテーブルも変更になっております。",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2026/12/03",
+    "day": "木",
+    "artist": "ご注意ください。",
+    "title": "※ 出演を予定していたmickeyは諸事情によりキャンセルとなりました。",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3242,8 +3260,8 @@
   {
     "date": "2026/12/04",
     "day": "金",
-    "artist": "扇町para-dice",
-    "title": "OPEN 18:30",
+    "artist": "para-dice企画",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3252,7 +3270,7 @@
     "date": "2026/12/04",
     "day": "金",
     "artist": "karasuuri『blue』release tour 2026 para-dice",
-    "title": "OPEN 18:30",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3261,7 +3279,7 @@
     "date": "2026/12/04",
     "day": "金",
     "artist": "GOLDFISH ADVENTURE",
-    "title": "OPEN 18:30",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3270,7 +3288,7 @@
     "date": "2026/12/04",
     "day": "金",
     "artist": "WithRungeer",
-    "title": "OPEN 18:30",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3279,7 +3297,7 @@
     "date": "2026/12/04",
     "day": "金",
     "artist": "青い紫陽花",
-    "title": "OPEN 18:30",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3288,7 +3306,7 @@
     "date": "2026/12/04",
     "day": "金",
     "artist": "karasuuri",
-    "title": "OPEN 18:30",
+    "title": "karasuuri『blue』release tour 2026 para-dice",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3827,8 +3845,17 @@
   {
     "date": "2026/12/18",
     "day": "金",
-    "artist": "マッドショットガン and more...",
-    "title": "マッドショットガン",
+    "artist": "マッドショットガン",
+    "title": "マッドショットガン/ madohi",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2026/12/18",
+    "day": "金",
+    "artist": "madohi and more...",
+    "title": "マッドショットガン/ madohi",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -8208,15 +8235,6 @@
     "note": ""
   },
   {
-    "date": "2026/12/11",
-    "day": "金",
-    "artist": "...and more",
-    "title": "club vijon pre.【NOSE FESTIIVAL～鼻祭 ポール店長36歳生誕祭～】",
-    "url": "https://vijon.jp/schedule/detail/55469",
-    "venue": "北堀江club vijon",
-    "note": ""
-  },
-  {
     "date": "2026/12/12",
     "day": "土",
     "artist": "Stardust Alone",
@@ -9311,6 +9329,15 @@
     "artist": "台所きっちん",
     "title": "【FOREVER YOUNG】",
     "url": "https://vijon.jp/schedule/detail/56266",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/11",
+    "day": "木",
+    "artist": "枕芸者しと ワンマンライブ",
+    "title": "枕芸者しと LIVE 2027 「三面記事の女」",
+    "url": "https://vijon.jp/schedule/detail/56908",
     "venue": "北堀江club vijon",
     "note": ""
   },
@@ -11129,6 +11156,123 @@
     "artist": "YRD Leo",
     "title": "YRD Leo SOLO LIVE 2026 「REUNION 2」",
     "url": "https://bangboo.jp/schedule/detail/55775",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "・Live ものごっズ",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "暮春",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "MurM",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "Monster",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "アルツライマー",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "Levelhrtd",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "boo",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "STREET SQUAD",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "雲雀",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "u_rah",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "Cosmic",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "・DJ cHiLLy",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/04",
+    "day": "金",
+    "artist": "So-ta  ・Dance tanakaito",
+    "title": "大阪エンタメ交流会 at 梅田bangboo",
+    "url": "https://bangboo.jp/schedule/detail/56909",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -15437,7 +15581,7 @@
   {
     "date": "2026/12/04",
     "day": "金",
-    "artist": "MERRY",
+    "artist": "カッチョMERRY",
     "title": "MATSURI DA ASOBE vol.5",
     "url": "https://clubdrop.jp/schedule/detail/53743",
     "venue": "アメリカ村DROP",
@@ -19233,6 +19377,15 @@
     "note": ""
   },
   {
+    "date": "2026/12/11",
+    "day": "金",
+    "artist": "matatabi",
+    "title": "詩亜美茄 × 甘沼こやぎ 合同生誕祭",
+    "url": "https://osaka-varon.jp/schedule/detail/54576",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
     "date": "2026/12/12",
     "day": "土",
     "artist": "the carber",
@@ -21314,7 +21467,16 @@
   {
     "date": "2026/12/08",
     "day": "火",
-    "artist": "ヨギショータロー アキタタクミ藤岡慶行",
+    "artist": "ヨギショータロー アキタタクミジャガー西宮",
+    "title": "VIVA LA OTONA Ⅳ",
+    "url": "https://osaka-zeela.jp/schedule/detail/52490",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2026/12/08",
+    "day": "火",
+    "artist": "藤岡慶行",
     "title": "VIVA LA OTONA Ⅳ",
     "url": "https://osaka-zeela.jp/schedule/detail/52490",
     "venue": "Zeela",
@@ -21324,15 +21486,6 @@
     "date": "2026/12/08",
     "day": "火",
     "artist": "ちーちゃん",
-    "title": "VIVA LA OTONA Ⅳ",
-    "url": "https://osaka-zeela.jp/schedule/detail/52490",
-    "venue": "Zeela",
-    "note": ""
-  },
-  {
-    "date": "2026/12/08",
-    "day": "火",
-    "artist": "田中智裕",
     "title": "VIVA LA OTONA Ⅳ",
     "url": "https://osaka-zeela.jp/schedule/detail/52490",
     "venue": "Zeela",
@@ -25787,6 +25940,15 @@
   {
     "date": "2027/01/08",
     "day": "金",
+    "artist": "新井清人",
+    "title": "LoversRock",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/08",
+    "day": "金",
     "artist": "※出演予定の異星人はキャンセルとなりました。",
     "title": "LoversRock",
     "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
@@ -26095,6 +26257,42 @@
     "day": "水",
     "artist": "舞島みき",
     "title": "girlstalk",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "「Music Joint vol.8」",
+    "title": "12th ANNIVERSARY LIVE TOUR",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "acane",
+    "title": "12th ANNIVERSARY LIVE TOUR",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "虎鷹",
+    "title": "12th ANNIVERSARY LIVE TOUR",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "かみじ まさと",
+    "title": "12th ANNIVERSARY LIVE TOUR",
     "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
     "venue": "knave",
     "note": ""
