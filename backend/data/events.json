@@ -5769,6 +5769,24 @@
     "note": ""
   },
   {
+    "date": "2026/12/10",
+    "day": "木",
+    "artist": "ハピネスクラッカー！",
+    "title": "おためし⁉あたぱち　おたぱちっ！in OSAKA",
+    "url": "https://bangboo.jp/schedule/detail/55177",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/10",
+    "day": "木",
+    "artist": "あたまのなかは8ビット⁉",
+    "title": "おためし⁉あたぱち　おたぱちっ！in OSAKA",
+    "url": "https://bangboo.jp/schedule/detail/55177",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
     "date": "2026/12/11",
     "day": "金",
     "artist": "■HOST◾️THE GAME SHOP   ◾️LIVE◾️",
@@ -6224,6 +6242,24 @@
     "artist": "Asters Seed練習生",
     "title": "DREAMIDOL in梅田BANGBOO",
     "url": "https://bangboo.jp/schedule/detail/50034",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "アクアリウム。",
+    "title": "FROM COLLAPSE TO CREATION",
+    "url": "https://bangboo.jp/schedule/detail/45746",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "めろでぃらびっと",
+    "title": "FROM COLLAPSE TO CREATION",
+    "url": "https://bangboo.jp/schedule/detail/45746",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -9254,7 +9290,34 @@
   {
     "date": "2026/12/18",
     "day": "金",
+    "artist": "YUGUREMI",
+    "title": "依采生誕祭『un petit vœu』",
+    "url": "https://clubdrop.jp/schedule/detail/51887",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2026/12/18",
+    "day": "金",
+    "artist": "さくまる。",
+    "title": "依采生誕祭『un petit vœu』",
+    "url": "https://clubdrop.jp/schedule/detail/51887",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2026/12/18",
+    "day": "金",
     "artist": "cleomery",
+    "title": "依采生誕祭『un petit vœu』",
+    "url": "https://clubdrop.jp/schedule/detail/51887",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2026/12/18",
+    "day": "金",
+    "artist": "依采",
     "title": "依采生誕祭『un petit vœu』",
     "url": "https://clubdrop.jp/schedule/detail/51887",
     "venue": "アメリカ村DROP",
@@ -9450,11 +9513,83 @@
     "note": ""
   },
   {
+    "date": "2026/12/31",
+    "day": "木",
+    "artist": "comig soon!!",
+    "title": "Dromatsuri pre COUNTDOWN DROP 26/27",
+    "url": "https://clubdrop.jp/schedule/detail/53347",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
     "date": "2027/01/10",
     "day": "日",
     "artist": "カイジューバイミー",
     "title": "カイジューバイミー全国ツアー2026-2027 『紅き星屑ども』〜転がる夜には福きたる〜",
     "url": "https://clubdrop.jp/schedule/detail/55008",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "ノーサイド・アウトサウダー",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "THE RABBIT'S FOOT",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "Ura",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "Free Aqua Butterfly",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "にゃんにゃん倶楽部",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "ノーミスガールズ",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/13",
+    "day": "水",
+    "artist": "KAMuRO",
+    "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
+    "url": "https://clubdrop.jp/schedule/detail/56973",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -11163,6 +11298,15 @@
     "date": "2026/12/19",
     "day": "土",
     "artist": "スイモアマイモン！",
+    "title": "POPiSTA",
+    "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/19",
+    "day": "土",
+    "artist": "キューハチパーセント!",
     "title": "POPiSTA",
     "url": "https://osaka-varon.jp/schedule/detail/49344",
     "venue": "VARON",
@@ -13097,8 +13241,26 @@
   {
     "date": "2027/01/17",
     "day": "日",
-    "artist": "LUMiRiSE 他",
-    "title": "LUMiRiSE 1st EP RELEASE TOUR",
+    "artist": "LUMiRiSE",
+    "title": "LUMiRiSE 1st EP RELEASE Tour「HELL-O WORLD」",
+    "url": "https://osaka-zeela.jp/schedule/detail/54250",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/17",
+    "day": "日",
+    "artist": "Disconnect Cendrillon",
+    "title": "LUMiRiSE 1st EP RELEASE Tour「HELL-O WORLD」",
+    "url": "https://osaka-zeela.jp/schedule/detail/54250",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/17",
+    "day": "日",
+    "artist": "折原伊桜",
+    "title": "LUMiRiSE 1st EP RELEASE Tour「HELL-O WORLD」",
     "url": "https://osaka-zeela.jp/schedule/detail/54250",
     "venue": "Zeela",
     "note": ""
