@@ -3953,15 +3953,6 @@
   {
     "date": "2026/12/07",
     "day": "月",
-    "artist": "ノタロネ",
-    "title": "【キタホリエボウネンノススメ】- NEXT -",
-    "url": "https://vijon.jp/schedule/detail/55180",
-    "venue": "北堀江club vijon",
-    "note": ""
-  },
-  {
-    "date": "2026/12/07",
-    "day": "月",
     "artist": "the_kurunoon",
     "title": "【キタホリエボウネンノススメ】- NEXT -",
     "url": "https://vijon.jp/schedule/detail/55180",
@@ -3980,7 +3971,7 @@
   {
     "date": "2026/12/07",
     "day": "月",
-    "artist": "P-kidz",
+    "artist": "P-kidz  ※出演予定でしたノタロネが出演キャンセルとなりました。それに伴いオープンスタートが変更しております。",
     "title": "【キタホリエボウネンノススメ】- NEXT -",
     "url": "https://vijon.jp/schedule/detail/55180",
     "venue": "北堀江club vijon",
@@ -4070,15 +4061,6 @@
   {
     "date": "2026/12/09",
     "day": "水",
-    "artist": "THE HemRocks",
-    "title": "club vijon×MatchVox pre. 【NORTH EIGHT FIGHT】大阪編",
-    "url": "https://vijon.jp/schedule/detail/54707",
-    "venue": "北堀江club vijon",
-    "note": ""
-  },
-  {
-    "date": "2026/12/09",
-    "day": "水",
     "artist": "NovaFlash",
     "title": "club vijon×MatchVox pre. 【NORTH EIGHT FIGHT】大阪編",
     "url": "https://vijon.jp/schedule/detail/54707",
@@ -4088,7 +4070,7 @@
   {
     "date": "2026/12/09",
     "day": "水",
-    "artist": "THE QOORANZ",
+    "artist": "THE QOORANZ ※出演予定でしたTHE HemRocksはメンバーの体調不良の為、出演キャンセルとなりました。",
     "title": "club vijon×MatchVox pre. 【NORTH EIGHT FIGHT】大阪編",
     "url": "https://vijon.jp/schedule/detail/54707",
     "venue": "北堀江club vijon",
@@ -5699,15 +5681,6 @@
   {
     "date": "2026/12/08",
     "day": "火",
-    "artist": "UNVEIL",
-    "title": "The Dawn of a New Era vol.9",
-    "url": "https://bangboo.jp/schedule/detail/54389",
-    "venue": "梅田BANGBOO",
-    "note": ""
-  },
-  {
-    "date": "2026/12/08",
-    "day": "火",
     "artist": "SOL BEHIND THE CROWD",
     "title": "The Dawn of a New Era vol.9",
     "url": "https://bangboo.jp/schedule/detail/54389",
@@ -5727,6 +5700,15 @@
     "date": "2026/12/08",
     "day": "火",
     "artist": "KEEP FROZEN",
+    "title": "The Dawn of a New Era vol.9",
+    "url": "https://bangboo.jp/schedule/detail/54389",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/08",
+    "day": "火",
+    "artist": "※出演予定でしたUNVEILはメンバーの体調不良により出演キャンセルとなりました。",
     "title": "The Dawn of a New Era vol.9",
     "url": "https://bangboo.jp/schedule/detail/54389",
     "venue": "梅田BANGBOO",
@@ -5772,7 +5754,7 @@
     "date": "2026/12/10",
     "day": "木",
     "artist": "ハピネスクラッカー！",
-    "title": "おためし⁉あたぱち　おたぱちっ！in OSAKA",
+    "title": "お試し⁉あたぱち企画　『おたぱちっ！in OSAKA』",
     "url": "https://bangboo.jp/schedule/detail/55177",
     "venue": "梅田BANGBOO",
     "note": ""
@@ -5781,7 +5763,7 @@
     "date": "2026/12/10",
     "day": "木",
     "artist": "あたまのなかは8ビット⁉",
-    "title": "おためし⁉あたぱち　おたぱちっ！in OSAKA",
+    "title": "お試し⁉あたぱち企画　『おたぱちっ！in OSAKA』",
     "url": "https://bangboo.jp/schedule/detail/55177",
     "venue": "梅田BANGBOO",
     "note": ""
@@ -11309,6 +11291,78 @@
     "artist": "キューハチパーセント!",
     "title": "POPiSTA",
     "url": "https://osaka-varon.jp/schedule/detail/49344",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "sync sens",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "ディノゾール",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "ちくわ",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "SOCIAL×MATCH",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "LuvHz",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "BUGTTE！",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "Arch Angel",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/22",
+    "day": "火",
+    "artist": "とにとゆうか？",
+    "title": "chemical reaction 番外編 Xmas SP",
+    "url": "https://osaka-varon.jp/schedule/detail/52609",
     "venue": "VARON",
     "note": ""
   },
