@@ -2126,8 +2126,17 @@
   {
     "date": "2027/01/09",
     "day": "土",
+    "artist": "Akira",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/09",
+    "day": "土",
     "artist": "そうごじた",
-    "title": "そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2136,7 +2145,7 @@
     "date": "2027/01/09",
     "day": "土",
     "artist": "Kenta Kaneko",
-    "title": "そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2145,7 +2154,7 @@
     "date": "2027/01/09",
     "day": "土",
     "artist": "arbor on the ridgeway",
-    "title": "そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2154,7 +2163,7 @@
     "date": "2027/01/09",
     "day": "土",
     "artist": "石岡幸大",
-    "title": "そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2162,8 +2171,8 @@
   {
     "date": "2027/01/09",
     "day": "土",
-    "artist": "まーし and more...",
-    "title": "そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
+    "artist": "まーし",
+    "title": "Akira / そうごじた / Kenta Kaneko / arbor on the ridgeway / 石岡幸大 / まーし",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2225,8 +2234,8 @@
   {
     "date": "2027/01/11",
     "day": "月祝",
-    "artist": "リリスバンド",
-    "title": "リリスバンド / ザ・マンガンズ  / リバプールズ / ネル",
+    "artist": "ザ・マンガンズ",
+    "title": "OPEN 17:00",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2234,8 +2243,26 @@
   {
     "date": "2027/01/11",
     "day": "月祝",
-    "artist": "ザ・マンガンズ",
-    "title": "リリスバンド / ザ・マンガンズ  / リバプールズ / ネル",
+    "artist": "リリスバンド",
+    "title": "OPEN 17:00",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/11",
+    "day": "月祝",
+    "artist": "生まれたての鯨",
+    "title": "OPEN 17:00",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/11",
+    "day": "月祝",
+    "artist": "ネル",
+    "title": "OPEN 17:00",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2244,16 +2271,7 @@
     "date": "2027/01/11",
     "day": "月祝",
     "artist": "リバプールズ",
-    "title": "リリスバンド / ザ・マンガンズ  / リバプールズ / ネル",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/11",
-    "day": "月祝",
-    "artist": "ネル and more...",
-    "title": "リリスバンド / ザ・マンガンズ  / リバプールズ / ネル",
+    "title": "OPEN 17:00",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2594,26 +2612,8 @@
   {
     "date": "2027/01/24",
     "day": "日",
-    "artist": "ワタリガラス",
-    "title": "ワタリガラス / JuicyBlood / MOGETS / 愛犬課 / 村瀬裕子",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/24",
-    "day": "日",
-    "artist": "JuicyBlood",
-    "title": "ワタリガラス / JuicyBlood / MOGETS / 愛犬課 / 村瀬裕子",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/01/24",
-    "day": "日",
-    "artist": "MOGETS",
-    "title": "ワタリガラス / JuicyBlood / MOGETS / 愛犬課 / 村瀬裕子",
+    "artist": "Juicy≠Blood",
+    "title": "OPEN 16:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2622,7 +2622,7 @@
     "date": "2027/01/24",
     "day": "日",
     "artist": "愛犬課",
-    "title": "ワタリガラス / JuicyBlood / MOGETS / 愛犬課 / 村瀬裕子",
+    "title": "OPEN 16:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2630,8 +2630,35 @@
   {
     "date": "2027/01/24",
     "day": "日",
-    "artist": "村瀬裕子 and more...",
-    "title": "ワタリガラス / JuicyBlood / MOGETS / 愛犬課 / 村瀬裕子",
+    "artist": "mickey",
+    "title": "OPEN 16:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "村瀬裕子",
+    "title": "OPEN 16:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "MOGETS",
+    "title": "OPEN 16:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "ワタリガラス",
+    "title": "OPEN 16:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2640,7 +2667,7 @@
     "date": "2027/01/25",
     "day": "月",
     "artist": "ジョニーkグッド",
-    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2649,7 +2676,7 @@
     "date": "2027/01/25",
     "day": "月",
     "artist": "武下直樹",
-    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2658,7 +2685,7 @@
     "date": "2027/01/25",
     "day": "月",
     "artist": "中村タカユキ",
-    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2666,8 +2693,26 @@
   {
     "date": "2027/01/25",
     "day": "月",
-    "artist": "KAJO and more...",
-    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO",
+    "artist": "KAJO",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/25",
+    "day": "月",
+    "artist": "池原匡一郎",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/25",
+    "day": "月",
+    "artist": "本城タカヒロ",
+    "title": "ジョニーkグッド / 武下直樹 / 中村タカユキ / KAJO / 池原匡一郎 / 本城タカヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2937,7 +2982,7 @@
     "date": "2027/02/04",
     "day": "木",
     "artist": "MCSHIGE Rockingchair",
-    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ",
+    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ / 黒色青年 / 奴亦准electric",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2946,7 +2991,7 @@
     "date": "2027/02/04",
     "day": "木",
     "artist": "第七警察",
-    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ",
+    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ / 黒色青年 / 奴亦准electric",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2954,8 +2999,35 @@
   {
     "date": "2027/02/04",
     "day": "木",
-    "artist": "ヘテロズ and more...",
-    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ",
+    "artist": "ヘテロズ",
+    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ / 黒色青年 / 奴亦准electric",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "黒色青年",
+    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ / 黒色青年 / 奴亦准electric",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "奴亦准electric and more...",
+    "title": "MCSHIGE Rockingchair / 第七警察 / ヘテロズ / 黒色青年 / 奴亦准electric",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/05",
+    "day": "金",
+    "artist": "Nancy-Punch",
+    "title": "Nancy-Punch / gorsch…… / Running Home Run / キュンキュンズ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2964,7 +3036,7 @@
     "date": "2027/02/05",
     "day": "金",
     "artist": "gorsch……",
-    "title": "gorsch…… / Running Home Run / キュンキュンズ",
+    "title": "Nancy-Punch / gorsch…… / Running Home Run / キュンキュンズ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2973,7 +3045,7 @@
     "date": "2027/02/05",
     "day": "金",
     "artist": "Running Home Run",
-    "title": "gorsch…… / Running Home Run / キュンキュンズ",
+    "title": "Nancy-Punch / gorsch…… / Running Home Run / キュンキュンズ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -2982,7 +3054,7 @@
     "date": "2027/02/05",
     "day": "金",
     "artist": "キュンキュンズ and more...",
-    "title": "gorsch…… / Running Home Run / キュンキュンズ",
+    "title": "Nancy-Punch / gorsch…… / Running Home Run / キュンキュンズ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3089,8 +3161,17 @@
   {
     "date": "2027/02/12",
     "day": "金",
+    "artist": "イマイカリクニヒコ",
+    "title": "イマイカリクニヒコ / ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/12",
+    "day": "金",
     "artist": "ホシノコウスケ",
-    "title": "ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
+    "title": "イマイカリクニヒコ / ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3099,7 +3180,7 @@
     "date": "2027/02/12",
     "day": "金",
     "artist": "ジェットTAMURA",
-    "title": "ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
+    "title": "イマイカリクニヒコ / ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3108,7 +3189,7 @@
     "date": "2027/02/12",
     "day": "金",
     "artist": "イヌイタダユキ",
-    "title": "ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
+    "title": "イマイカリクニヒコ / ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3117,7 +3198,7 @@
     "date": "2027/02/12",
     "day": "金",
     "artist": "モリ やすヒロ and more...",
-    "title": "ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
+    "title": "イマイカリクニヒコ / ホシノコウスケ / ジェットTAMURA / イヌイタダユキ / モリ やすヒロ",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3179,7 +3260,16 @@
   {
     "date": "2027/02/16",
     "day": "火",
-    "artist": "Social Cig and more...",
+    "artist": "Social Cig",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "THEOOO and more...",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -3224,8 +3314,26 @@
   {
     "date": "2027/02/18",
     "day": "木",
+    "artist": "植野将史",
+    "title": "植野将史(NEAREQUAL) / 歪みの国のチェルシー / obishi",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/18",
+    "day": "木",
+    "artist": "歪みの国のチェルシー",
+    "title": "植野将史(NEAREQUAL) / 歪みの国のチェルシー / obishi",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/18",
+    "day": "木",
     "artist": "obishi and more...",
-    "title": "obishi",
+    "title": "植野将史(NEAREQUAL) / 歪みの国のチェルシー / obishi",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3269,8 +3377,26 @@
   {
     "date": "2027/02/20",
     "day": "土",
+    "artist": "ダルバートダルバート",
+    "title": "ダルバートダルバート / タイラキタ / The Folking Poors(Japan) / くじけな",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/20",
+    "day": "土",
+    "artist": "タイラキタ",
+    "title": "ダルバートダルバート / タイラキタ / The Folking Poors(Japan) / くじけな",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/20",
+    "day": "土",
     "artist": "The Folking Poors",
-    "title": "The Folking Poors(Japan) / くじけな",
+    "title": "ダルバートダルバート / タイラキタ / The Folking Poors(Japan) / くじけな",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3279,7 +3405,7 @@
     "date": "2027/02/20",
     "day": "土",
     "artist": "くじけな and more...",
-    "title": "The Folking Poors(Japan) / くじけな",
+    "title": "ダルバートダルバート / タイラキタ / The Folking Poors(Japan) / くじけな",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3332,7 +3458,16 @@
   {
     "date": "2027/02/22",
     "day": "月",
-    "artist": "buncho and more...",
+    "artist": "buncho",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/22",
+    "day": "月",
+    "artist": "the dominant curve  and more...",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -3341,8 +3476,17 @@
   {
     "date": "2027/02/23",
     "day": "火祝",
+    "artist": "二十人",
+    "title": "二十人 / wait!!! / nnug",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/23",
+    "day": "火祝",
     "artist": "wait!!!",
-    "title": "wait!!! / nnug",
+    "title": "二十人 / wait!!! / nnug",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3351,7 +3495,7 @@
     "date": "2027/02/23",
     "day": "火祝",
     "artist": "nnug and more...",
-    "title": "wait!!! / nnug",
+    "title": "二十人 / wait!!! / nnug",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3404,7 +3548,7 @@
   {
     "date": "2027/02/25",
     "day": "木",
-    "artist": "DOVE and more...",
+    "artist": "DOVE",
     "title": "夜行 / カラスノピーク / 京橋光(f.カリニャンクール) / 河口紡 / 亜偉瑠 / DOVE",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -3413,8 +3557,26 @@
   {
     "date": "2027/02/26",
     "day": "金",
+    "artist": "GOLDFISH ADVENTURE",
+    "title": "GOLDFISH ADVENTURE / the blue sundays",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/26",
+    "day": "金",
     "artist": "the blue sundays and more...",
-    "title": "the blue sundays",
+    "title": "GOLDFISH ADVENTURE / the blue sundays",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/27",
+    "day": "土",
+    "artist": "Jamie",
+    "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3423,7 +3585,7 @@
     "date": "2027/02/27",
     "day": "土",
     "artist": "THE 王様クジラ",
-    "title": "THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
+    "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3432,7 +3594,7 @@
     "date": "2027/02/27",
     "day": "土",
     "artist": "The Lacquers",
-    "title": "THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
+    "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3441,7 +3603,7 @@
     "date": "2027/02/27",
     "day": "土",
     "artist": "ワービー＆サービー",
-    "title": "THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
+    "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3450,7 +3612,7 @@
     "date": "2027/02/27",
     "day": "土",
     "artist": "DOROTHY and more...",
-    "title": "THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
+    "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -7182,6 +7344,15 @@
     "note": ""
   },
   {
+    "date": "2026/12/24",
+    "day": "木",
+    "artist": "ネテルダイヤ、skill of light、LuvHz、SOCIAL×MATCH 、マイフェアガール  、妖狐繚乱、9uasar、むげんこんぜ、LricalPopParadox、ディノゾール、UNOW、I.VILL アパレルブース  Winland  player",
+    "title": "ネテルダイヤpre.  【Diamond Polishers】 in梅田BANGBOO",
+    "url": "https://bangboo.jp/schedule/detail/54875",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
     "date": "2026/12/25",
     "day": "金",
     "artist": "すべての瞬間は君だった。",
@@ -7502,6 +7673,15 @@
     "artist": "雷華ｰRAIKAｰ",
     "title": "COLORFUL FEST COUNT DOWN 26→27",
     "url": "https://bangboo.jp/schedule/detail/57118",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2027/01/04",
+    "day": "月",
+    "artist": "coming soon...",
+    "title": "にがわ卒業企画",
+    "url": "https://bangboo.jp/schedule/detail/56331",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -8096,6 +8276,15 @@
     "artist": "NA2MI",
     "title": "【松藤ROCK FESTIVAL'26-27】day2千秋楽公演「新年会」",
     "url": "https://bangboo.jp/schedule/detail/53677",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2027/01/10",
+    "day": "日",
+    "artist": "砂利BoyZ",
+    "title": "砂利BoyZ 3rd Live at 梅田BANGBOO",
+    "url": "https://bangboo.jp/schedule/detail/51560",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -10107,6 +10296,15 @@
     "note": ""
   },
   {
+    "date": "2027/02/21",
+    "day": "日",
+    "artist": "COUNTERPARTS 他",
+    "title": "BLOODAXE TOUR COUNTERPARTS JAPAN TOUR 2027",
+    "url": "https://clubdrop.jp/schedule/detail/55850",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
     "date": "2027/03/12",
     "day": "金",
     "artist": "DRAIN",
@@ -10146,7 +10344,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "ORCALAND",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10155,7 +10353,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "shallm",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10164,7 +10362,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "Junkie Machine",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10173,7 +10371,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "13.3g",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10182,7 +10380,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "HINONABE",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10191,7 +10389,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "東京、君がいない街",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10200,7 +10398,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "アルル",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -10209,7 +10407,7 @@
     "date": "2027/03/27",
     "day": "土",
     "artist": "ウマシカて",
-    "title": "ver 2026/12/04 公　演　概　要 公演タイトル",
+    "title": "MiMiNOKOROCK FES JAPAN in 大阪 2027",
     "url": "https://clubdrop.jp/schedule/detail/52377",
     "venue": "アメリカ村DROP",
     "note": ""
@@ -16267,6 +16465,51 @@
     "day": "水",
     "artist": "舞島みき",
     "title": "girlstalk",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/21",
+    "day": "木",
+    "artist": "SpoZic",
+    "title": "『響鳴 -Kyomei- vol.8』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/21",
+    "day": "木",
+    "artist": "Beginning Of Sunday",
+    "title": "『響鳴 -Kyomei- vol.8』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/21",
+    "day": "木",
+    "artist": "mi0",
+    "title": "『響鳴 -Kyomei- vol.8』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/21",
+    "day": "木",
+    "artist": "SeLfish",
+    "title": "『響鳴 -Kyomei- vol.8』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/01/21",
+    "day": "木",
+    "artist": "and more…",
+    "title": "『響鳴 -Kyomei- vol.8』",
     "url": "http://www.knave.co.jp/schedule/s_2027_01.html",
     "venue": "knave",
     "note": ""
