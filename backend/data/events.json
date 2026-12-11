@@ -4385,6 +4385,51 @@
   {
     "date": "2026/12/12",
     "day": "土",
+    "artist": "SPRISE",
+    "title": "XXXXXX",
+    "url": "https://vijon.jp/schedule/detail/58175",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2026/12/12",
+    "day": "土",
+    "artist": "アブソプ",
+    "title": "XXXXXX",
+    "url": "https://vijon.jp/schedule/detail/58175",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2026/12/12",
+    "day": "土",
+    "artist": "無花果とマシンガン",
+    "title": "",
+    "url": "https://vijon.jp/schedule/detail/58204",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2026/12/12",
+    "day": "土",
+    "artist": "ディノゾール",
+    "title": "",
+    "url": "https://vijon.jp/schedule/detail/58204",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2026/12/12",
+    "day": "土",
+    "artist": "SKILL of light",
+    "title": "",
+    "url": "https://vijon.jp/schedule/detail/58204",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2026/12/12",
+    "day": "土",
     "artist": "Stardust Alone",
     "title": "Stardust Alone pre. LIVERALLY Vol.1",
     "url": "https://vijon.jp/schedule/detail/51029",
@@ -5904,6 +5949,69 @@
     "note": ""
   },
   {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "GTK GROOVE LABO",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "アランボウカ",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "Yusuke Terauchi",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "テコタロウ",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "sumida",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "唯一の孤島",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/09",
+    "day": "火",
+    "artist": "ウサミココノカ",
+    "title": "club vijon Pre.【CONNECTIVIJON】",
+    "url": "https://vijon.jp/schedule/detail/57085",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
     "date": "2027/02/11",
     "day": "木",
     "artist": "枕芸者しと ワンマンライブ",
@@ -6897,8 +7005,8 @@
     "date": "2026/12/13",
     "day": "日",
     "artist": "アクアリウム。",
-    "title": "FROM COLLAPSE TO CREATION",
-    "url": "https://bangboo.jp/schedule/detail/45746",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -6906,8 +7014,53 @@
     "date": "2026/12/13",
     "day": "日",
     "artist": "めろでぃらびっと",
-    "title": "FROM COLLAPSE TO CREATION",
-    "url": "https://bangboo.jp/schedule/detail/45746",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "ボクセカ",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "CRYZ",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "ちょこみんと",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "あおぞらをキミに",
+    "title": "知らんけどFes.mini",
+    "url": "https://bangboo.jp/schedule/detail/58199",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
+    "date": "2026/12/13",
+    "day": "日",
+    "artist": "ワッツ◎さーくる",
+    "title": "ワッツ◎さーくる VIPだけLIVE」",
+    "url": "https://bangboo.jp/schedule/detail/58195",
     "venue": "梅田BANGBOO",
     "note": ""
   },
@@ -8685,6 +8838,15 @@
     "note": ""
   },
   {
+    "date": "2027/01/15",
+    "day": "金",
+    "artist": "iBi 　メンバー：岩谷大志／亀田結心／カーネル・カイ／Cooper Hayato／JIN／田上悠斗",
+    "title": "iBi 5th LIVE[New year wish]",
+    "url": "https://bangboo.jp/schedule/detail/56682",
+    "venue": "梅田BANGBOO",
+    "note": ""
+  },
+  {
     "date": "2027/01/21",
     "day": "木",
     "artist": "WONDER CITY BOYS",
@@ -10073,15 +10235,6 @@
   {
     "date": "2026/12/13",
     "day": "日",
-    "artist": "ayane",
-    "title": "Section U.G presents 「暴年会」",
-    "url": "https://clubdrop.jp/schedule/detail/57864",
-    "venue": "アメリカ村DROP",
-    "note": ""
-  },
-  {
-    "date": "2026/12/13",
-    "day": "日",
     "artist": "MAHねむすけ神能呉緒",
     "title": "Section U.G presents 「暴年会」",
     "url": "https://clubdrop.jp/schedule/detail/57864",
@@ -10542,8 +10695,8 @@
     "date": "2027/01/22",
     "day": "金",
     "artist": "The Number Zero",
-    "title": "The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
-    "url": "https://clubdrop.jp/schedule/detail/55929",
+    "title": "Girls,Girls,Girls, The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
+    "url": "https://clubdrop.jp/schedule/detail/58097",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -10551,17 +10704,35 @@
     "date": "2027/01/22",
     "day": "金",
     "artist": "AINSEL",
-    "title": "The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
-    "url": "https://clubdrop.jp/schedule/detail/55929",
+    "title": "Girls,Girls,Girls, The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
+    "url": "https://clubdrop.jp/schedule/detail/58097",
     "venue": "アメリカ村DROP",
     "note": ""
   },
   {
     "date": "2027/01/22",
     "day": "金",
-    "artist": "and more",
-    "title": "The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
-    "url": "https://clubdrop.jp/schedule/detail/55929",
+    "artist": "ixSCREAM CORPSE",
+    "title": "Girls,Girls,Girls, The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
+    "url": "https://clubdrop.jp/schedule/detail/58097",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/22",
+    "day": "金",
+    "artist": "DIVIBE",
+    "title": "Girls,Girls,Girls, The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
+    "url": "https://clubdrop.jp/schedule/detail/58097",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/22",
+    "day": "金",
+    "artist": "ANYDOUBT",
+    "title": "Girls,Girls,Girls, The Number Zero\"GIVE ME A WORD\"TOUR 2026-2027 & AINSEL 10th Anniversary TOUR",
+    "url": "https://clubdrop.jp/schedule/detail/58097",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -10661,6 +10832,15 @@
     "artist": "wTBA",
     "title": "BLOODAXE TOUR DRAIN JAPAN TOUR 2027",
     "url": "https://clubdrop.jp/schedule/detail/53417",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/03/13",
+    "day": "土",
+    "artist": "9DayzGlitchClubTokyo",
+    "title": "9DayzGlitchClubTokyo LAST TOUR “Day9-Drug of Aurora-”",
+    "url": "https://clubdrop.jp/schedule/detail/56638",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -12780,6 +12960,60 @@
     "note": ""
   },
   {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "JunkJAM",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "LOOPMIND",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "StardustAlone",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "tenoto",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "The_eek",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/02/10",
+    "day": "水",
+    "artist": "ホシミッツ",
+    "title": "心斎橋VARON present's Day Dreamer vol.12",
+    "url": "https://osaka-varon.jp/schedule/detail/56857",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
     "date": "2027/02/26",
     "day": "金",
     "artist": "電脳ヒメカ",
@@ -14252,6 +14486,51 @@
     "artist": "sweet music ReMEMBERS",
     "title": "Zeela 大忘年会LIVE 2026 -13周年だよ全員集合-",
     "url": "https://osaka-zeela.jp/schedule/detail/52271",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "cleomery",
+    "title": "PANIPA大新年会2027",
+    "url": "https://osaka-zeela.jp/schedule/detail/55780",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "9DayzGlitchClubTokyo",
+    "title": "PANIPA大新年会2027",
+    "url": "https://osaka-zeela.jp/schedule/detail/55780",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "AZ-ON",
+    "title": "PANIPA大新年会2027",
+    "url": "https://osaka-zeela.jp/schedule/detail/55780",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "鳴ル神",
+    "title": "PANIPA大新年会2027",
+    "url": "https://osaka-zeela.jp/schedule/detail/55780",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "LUVRiX",
+    "title": "PANIPA大新年会2027",
+    "url": "https://osaka-zeela.jp/schedule/detail/55780",
     "venue": "Zeela",
     "note": ""
   },
