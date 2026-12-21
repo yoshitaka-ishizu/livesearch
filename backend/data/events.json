@@ -2963,7 +2963,16 @@
   {
     "date": "2027/01/20",
     "day": "水",
-    "artist": "ごまミヤザキナツキ",
+    "artist": "ごま",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/01/20",
+    "day": "水",
+    "artist": "ミヤザキナツキ",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -3494,8 +3503,8 @@
   {
     "date": "2027/02/04",
     "day": "木",
-    "artist": "よいまつり",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
+    "artist": "para-dice企画",
+    "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3503,35 +3512,8 @@
   {
     "date": "2027/02/04",
     "day": "木",
-    "artist": "第七警察",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/04",
-    "day": "木",
-    "artist": "奴亦准electric",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/04",
-    "day": "木",
-    "artist": "黒色青年",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/04",
-    "day": "木",
-    "artist": "ヘテロズ",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
+    "artist": "『 Spring Risshun 』",
+    "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3540,7 +3522,52 @@
     "date": "2027/02/04",
     "day": "木",
     "artist": "MCSHIGE Rockingchair",
-    "title": "よいまつり  / 第七警察  / 奴亦准electric  / 黒色青年  / ヘテロズ  / MCSHIGE Rockingchair",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "ヘテロズ",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "黒色青年",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "奴亦准electric",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "第七警察",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/04",
+    "day": "木",
+    "artist": "よいまつり",
+    "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3629,17 +3656,8 @@
   {
     "date": "2027/02/08",
     "day": "月",
-    "artist": "DooDeeCaa",
-    "title": "DooDeeCaa / 虚舟 dub experience / ユースランズ / torobi",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/08",
-    "day": "月",
     "artist": "虚舟 dub experience",
-    "title": "DooDeeCaa / 虚舟 dub experience / ユースランズ / torobi",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3648,16 +3666,7 @@
     "date": "2027/02/08",
     "day": "月",
     "artist": "ユースランズ",
-    "title": "DooDeeCaa / 虚舟 dub experience / ユースランズ / torobi",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/08",
-    "day": "月",
-    "artist": "torobi",
-    "title": "DooDeeCaa / 虚舟 dub experience / ユースランズ / torobi",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3666,7 +3675,25 @@
     "date": "2027/02/08",
     "day": "月",
     "artist": "andmo'",
-    "title": "DooDeeCaa / 虚舟 dub experience / ユースランズ / torobi",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/08",
+    "day": "月",
+    "artist": "DooDeeCaa",
+    "title": "OPEN 18:30",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/08",
+    "day": "月",
+    "artist": "torobi",
+    "title": "OPEN 18:30",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -3800,16 +3827,7 @@
   {
     "date": "2027/02/16",
     "day": "火",
-    "artist": "mypilotis",
-    "title": "para-dice企画",
-    "url": "https://para-dice.net/",
-    "venue": "扇町para-dice",
-    "note": ""
-  },
-  {
-    "date": "2027/02/16",
-    "day": "火",
-    "artist": "Social Cig",
+    "artist": "『 Powerslave 』",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -3828,6 +3846,24 @@
     "date": "2027/02/16",
     "day": "火",
     "artist": "カナデ",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "Social Cig",
+    "title": "para-dice企画",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "mypilotis",
     "title": "para-dice企画",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -4160,7 +4196,7 @@
   {
     "date": "2027/02/27",
     "day": "土",
-    "artist": "DOROTHY and more...",
+    "artist": "DOROTHY  and more...",
     "title": "Jamie / THE 王様クジラ / The Lacquers / ワービー＆サービー / DOROTHY",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
@@ -4170,7 +4206,7 @@
     "date": "2027/02/28",
     "day": "日",
     "artist": "THE FREE'Z",
-    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ",
+    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ / spiral chai",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -4179,7 +4215,7 @@
     "date": "2027/02/28",
     "day": "日",
     "artist": "Redboot2",
-    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ",
+    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ / spiral chai",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -4188,7 +4224,7 @@
     "date": "2027/02/28",
     "day": "日",
     "artist": "深淵",
-    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ",
+    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ / spiral chai",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -4196,8 +4232,17 @@
   {
     "date": "2027/02/28",
     "day": "日",
-    "artist": "UZUZ and more...",
-    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ",
+    "artist": "UZUZ",
+    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ / spiral chai",
+    "url": "https://para-dice.net/",
+    "venue": "扇町para-dice",
+    "note": ""
+  },
+  {
+    "date": "2027/02/28",
+    "day": "日",
+    "artist": "spiral chai and more...",
+    "title": "THE FREE'Z / Redboot2 / 深淵 / UZUZ / spiral chai",
     "url": "https://para-dice.net/",
     "venue": "扇町para-dice",
     "note": ""
@@ -7425,6 +7470,69 @@
     "note": ""
   },
   {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "Goo Goo Goo",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "Amazing Nights",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "マカセ",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "ANIMAMAL",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "P-kidz",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "A peace of cake",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/16",
+    "day": "火",
+    "artist": "ドギマギーズ",
+    "title": "【NEW VISION】vol.1",
+    "url": "https://vijon.jp/schedule/detail/56701",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
     "date": "2027/02/20",
     "day": "土",
     "artist": "ピウムジカ　ワンマンライブ",
@@ -7457,6 +7565,78 @@
     "artist": "ウルトラ寿司ふぁいやー",
     "title": "ウルトラ寿司ふぁいやー pre.【WE ARE THE BAND】",
     "url": "https://vijon.jp/schedule/detail/56821",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/28",
+    "day": "日",
+    "artist": "soratobiwo with FRIENDS",
+    "title": "soratobiwo 15th Anniversary 「soratobiwo with FRIENDS」one-man live",
+    "url": "https://vijon.jp/schedule/detail/56961",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/02/28",
+    "day": "日",
+    "artist": "soratobiwo and guest",
+    "title": "soratobiwo 15th Anniversary 「soratobiwo with RIVALS」",
+    "url": "https://vijon.jp/schedule/detail/56960",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "イチバンロック",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "トキメキに死す！",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "SwagClown",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "Running Home Run",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "ヌーディーブランク",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
+    "venue": "北堀江club vijon",
+    "note": ""
+  },
+  {
+    "date": "2027/03/10",
+    "day": "水",
+    "artist": "The Green Barks",
+    "title": "【TAGIRUYORU】vol.2",
+    "url": "https://vijon.jp/schedule/detail/56788",
     "venue": "北堀江club vijon",
     "note": ""
   },
@@ -13221,6 +13401,15 @@
     "note": ""
   },
   {
+    "date": "2027/01/11",
+    "day": "月",
+    "artist": "世ノ果テデ人形ハ唯哂フ。",
+    "title": "関東名阪-神ヲ喰ラウ詩-『大阪編』",
+    "url": "https://clubdrop.jp/schedule/detail/56481",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
     "date": "2027/01/13",
     "day": "水",
     "artist": "ノーサイド・アウトサウダー",
@@ -15512,6 +15701,114 @@
     "artist": "淋菌PAR",
     "title": "しゅーへい卒業企画",
     "url": "https://osaka-varon.jp/schedule/detail/51407",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "ベース2ギター1",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "たなみやと愉快なお友達",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "ウェイウェイ社会人",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "AYAYA",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "告白実行委員会",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "myai go!!!",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "Fonige",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "ミヤシカ",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "めいめいしい",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "ゲイ",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "未完成ロック",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2026/12/29",
+    "day": "火",
+    "artist": "触らぬ恋に祟りなし",
+    "title": "みやみゆ企画～社会人編～",
+    "url": "https://osaka-varon.jp/schedule/detail/52495",
     "venue": "VARON",
     "note": ""
   },
@@ -18387,6 +18684,15 @@
     "note": ""
   },
   {
+    "date": "2027/01/12",
+    "day": "火",
+    "artist": "VIPLAD",
+    "title": "STAY RAD vol.19",
+    "url": "https://osaka-zeela.jp/schedule/detail/55942",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
     "date": "2027/01/13",
     "day": "水",
     "artist": "午前0時のWARUAGAKI",
@@ -18632,8 +18938,89 @@
   {
     "date": "2027/01/24",
     "day": "日",
-    "artist": "coming soon...",
-    "title": "HALL RENTAL",
+    "artist": "ウツ",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "死せる青春",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "SuGってる彼女",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "UNDEAD",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "アーデルハイド",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "Syamu Game",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "JOKER",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "どとうのひつじ",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "the GaZeTTa",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
+    "url": "https://osaka-zeela.jp/schedule/detail/53857",
+    "venue": "Zeela",
+    "note": ""
+  },
+  {
+    "date": "2027/01/24",
+    "day": "日",
+    "artist": "V.Monsters",
+    "title": "ヴィジュアルモンスターまっちブラックvs.おわりスカーレット",
     "url": "https://osaka-zeela.jp/schedule/detail/53857",
     "venue": "Zeela",
     "note": ""
@@ -22441,6 +22828,69 @@
     "day": "土",
     "artist": "※小学生以上要チケット ※未就学児入場不可",
     "title": "「梅垣義明の青い遺言状」",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "ぱなえand伊藤詩織",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "珠希美いな",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "海老沢茜",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "学園祭学園",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "松原雄太",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "RIKO",
+    "title": "『みんながすきなおんがく。』",
+    "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
+    "venue": "knave",
+    "note": ""
+  },
+  {
+    "date": "2027/03/07",
+    "day": "日",
+    "artist": "Reymiy",
+    "title": "『みんながすきなおんがく。』",
     "url": "http://www.knave.co.jp/schedule/s_2027_02.html",
     "venue": "knave",
     "note": ""
