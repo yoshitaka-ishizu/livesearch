@@ -14737,7 +14737,7 @@
     "day": "月",
     "artist": "THE GAME SHOP",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14746,7 +14746,7 @@
     "day": "月",
     "artist": "Maxx Xero",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14755,7 +14755,7 @@
     "day": "月",
     "artist": "Cats Rule The World",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14764,7 +14764,7 @@
     "day": "月",
     "artist": "羅刹",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14773,7 +14773,7 @@
     "day": "月",
     "artist": "MAGMAZ",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14782,16 +14782,43 @@
     "day": "月",
     "artist": "ENVY PARANOID",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
   {
     "date": "2027/01/04",
     "day": "月",
-    "artist": "ODMR andmore!! Shige-Bitch",
+    "artist": "ODMR",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/04",
+    "day": "月",
+    "artist": "UNVEILKimists",
+    "title": "NEW YEAR, MORE Jäger!",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/04",
+    "day": "月",
+    "artist": "Shige-Bitch",
+    "title": "NEW YEAR, MORE Jäger!",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/04",
+    "day": "月",
+    "artist": "tAiki",
+    "title": "NEW YEAR, MORE Jäger!",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14800,7 +14827,7 @@
     "day": "月",
     "artist": "ya!ya?",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14809,7 +14836,7 @@
     "day": "月",
     "artist": "byakko",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14818,7 +14845,7 @@
     "day": "月",
     "artist": "けいさく&べーやん",
     "title": "NEW YEAR, MORE Jäger!",
-    "url": "https://clubdrop.jp/schedule/detail/57708",
+    "url": "https://clubdrop.jp/schedule/detail/58566",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -14886,6 +14913,42 @@
     "note": ""
   },
   {
+    "date": "2027/01/05",
+    "day": "火",
+    "artist": "SKILL of light",
+    "title": "歪音少女戦線-WAION SHOUJO SENSEN-",
+    "url": "https://clubdrop.jp/schedule/detail/58579",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/05",
+    "day": "火",
+    "artist": "CØCØRIZE",
+    "title": "歪音少女戦線-WAION SHOUJO SENSEN-",
+    "url": "https://clubdrop.jp/schedule/detail/58579",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "Sucré･Box!",
+    "title": "TASTING PLAY ! ++ #12",
+    "url": "https://clubdrop.jp/schedule/detail/57303",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "Maze Raid++",
+    "title": "TASTING PLAY ! ++ #12",
+    "url": "https://clubdrop.jp/schedule/detail/57303",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
     "date": "2027/01/08",
     "day": "金",
     "artist": "AZ-ON",
@@ -14915,7 +14978,7 @@
   {
     "date": "2027/01/13",
     "day": "水",
-    "artist": "ノーサイド・アウトサウダー",
+    "artist": "ノーサイド・アウトサイダー",
     "title": "DROP presents. MAKE IT BETTER #002 - NEW YEAR PARTY -",
     "url": "https://clubdrop.jp/schedule/detail/56973",
     "venue": "アメリカ村DROP",
@@ -15818,6 +15881,42 @@
     "artist": "AMUTA",
     "title": "大阪お披露目無銭公演 -黎明-",
     "url": "https://clubdrop.jp/schedule/detail/57326",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/02/11",
+    "day": "木",
+    "artist": "UNDYING WORDS",
+    "title": "UNDYING WORDS pre. -NOT WHAT I WAS Release tour 2027 Vol.2-",
+    "url": "https://clubdrop.jp/schedule/detail/56902",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/02/11",
+    "day": "木",
+    "artist": "Sheglapes",
+    "title": "UNDYING WORDS pre. -NOT WHAT I WAS Release tour 2027 Vol.2-",
+    "url": "https://clubdrop.jp/schedule/detail/56902",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/02/11",
+    "day": "木",
+    "artist": "Magistina Saga",
+    "title": "UNDYING WORDS pre. -NOT WHAT I WAS Release tour 2027 Vol.2-",
+    "url": "https://clubdrop.jp/schedule/detail/56902",
+    "venue": "アメリカ村DROP",
+    "note": ""
+  },
+  {
+    "date": "2027/02/11",
+    "day": "木",
+    "artist": "ZIYOLA",
+    "title": "UNDYING WORDS pre. -NOT WHAT I WAS Release tour 2027 Vol.2-",
+    "url": "https://clubdrop.jp/schedule/detail/56902",
     "venue": "アメリカ村DROP",
     "note": ""
   },
@@ -18464,6 +18563,69 @@
     "artist": "プロボーカル根性",
     "title": "プロボーカル根性論",
     "url": "https://osaka-varon.jp/schedule/detail/54239",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "COzMICぱれーど",
+    "title": "『星宙きらり生誕LIVE』",
+    "url": "https://osaka-varon.jp/schedule/detail/58583",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "わんみゅーず！",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "Fortuness",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "アクアリウム",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "うぃるめり",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "CØCØRIZE",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
+    "venue": "VARON",
+    "note": ""
+  },
+  {
+    "date": "2027/01/06",
+    "day": "水",
+    "artist": "星宙きらり",
+    "title": "『COzMICぱれーど星宙きらり生誕LIVE 対バン編』",
+    "url": "https://osaka-varon.jp/schedule/detail/51862",
     "venue": "VARON",
     "note": ""
   },
